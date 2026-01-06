@@ -161,3 +161,6 @@ cython_debug/
 langchain-docs/
 .DS_Store
 .chroma_db/
+chroma_db/
+.vscode/
+.claude/
